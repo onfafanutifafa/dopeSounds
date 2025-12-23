@@ -9,7 +9,7 @@
 }   
 
 body {
-    background-color: #121212;
+    background-color: #b27575;
     color: #FFFFFF;
     display: flex;
     flex-direction: column;
@@ -44,4 +44,6 @@ audio {
     margin-top: 20px;
     width: 300px;
 }
+
+
 
